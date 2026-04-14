@@ -1,0 +1,147 @@
+.dashdet-page{
+    padding:28px;
+    min-height:100vh;
+    background:linear-gradient(120deg,#f7f9fc,#eef2f7);
+    font-family:system-ui;
+    margin-top: 60px;
+  }
+  
+  .dashdet-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-bottom:20px;
+    gap:10px;
+    flex-wrap:wrap;
+  }
+  
+  .dashdet-title{
+    font-size:24px;
+    font-weight:700;
+    color:#222;
+  }
+  
+  .dashdet-back,
+  .dashdet-export{
+    border:none;
+    padding:10px 18px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:14px;
+    transition:.25s;
+  }
+  
+  .dashdet-back{
+    background:#111;
+    color:#fff;
+  }
+  
+  .dashdet-back:hover{
+    background:#000;
+  }
+  
+  .dashdet-export{
+    background:#00a86b;
+    color:#fff;
+  }
+  
+  .dashdet-export:hover{
+    background:#008f5a;
+  }
+  
+  
+  .dashdet-table-wrap{
+    background:#fff;
+    border-radius:18px;
+    box-shadow:0 10px 30px rgba(0,0,0,.07);
+    overflow:auto;
+  }
+  
+  .dashdet-table{
+    width:100%;
+    border-collapse:collapse;
+  }
+  
+  .dashdet-table thead{
+    background:#111;
+    color:#fff;
+  }
+  
+  .dashdet-table th{
+    padding:16px;
+    text-align:left;
+  }
+  
+  .dashdet-table td{
+    padding:14px;
+    border-bottom:1px solid #eee;
+  }
+  
+  .dashdet-table tbody tr:hover{
+    background:#f7faff;
+  }
+  
+  .dashdet-empty{
+    text-align:center;
+    padding:40px;
+    color:#888;
+  }
+  
+  
+  .dashdet-loading{
+    text-align:center;
+    padding:60px;
+    font-size:18px;
+    font-weight:600;
+    color:#777;
+    animation:pulse 1.2s infinite;
+  }
+  
+  @keyframes pulse{
+    0%{opacity:.4}
+    50%{opacity:1}
+    100%{opacity:.4}
+  }
+  
+  
+  
+  /* MOBILE TABLE → CARD */
+  @media(max-width:768px){
+  
+    .dashdet-table thead{
+      display:none;
+    }
+  
+    .dashdet-table,
+    .dashdet-table tbody,
+    .dashdet-table tr,
+    .dashdet-table td{
+      display:block;
+      width:100%;
+    }
+  
+    .dashdet-table tr{
+      margin-bottom:14px;
+      background:#fff;
+      border-radius:14px;
+      padding:12px;
+      box-shadow:0 6px 18px rgba(0,0,0,.08);
+    }
+  
+    .dashdet-table td{
+      border:none;
+      display:flex;
+      justify-content:space-between;
+    }
+  
+    .dashdet-table td::before{
+      content:attr(data-label);
+      font-weight:600;
+      color:#666;
+    }
+  }
+  .dashdet-table tbody tr:hover{
+    background:lightblue !important;
+    transition:0.2s ease;
+    color: #111;
+   }

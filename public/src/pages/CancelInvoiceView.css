@@ -1,0 +1,40 @@
+.cancel-action{
+    margin-top:40px;
+    display:flex;
+    justify-content:center;
+    }
+    
+    .cancel-btn{
+    background:#d32f2f;
+    color:#fff;
+    padding:12px 28px;
+    border:none;
+    border-radius:6px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+    }
+    
+    .cancel-btn:hover{
+    background:#b71c1c;
+    }
+    
+    .cancelled-banner{
+    margin-top:40px;
+    text-align:center;
+    background:#d32f2f;
+    color:#fff;
+    font-size:18px;
+    font-weight:700;
+    padding:12px;
+    border-radius:6px;
+    letter-spacing:1px;
+    }
+    .pending-box {
+        margin: 10px 0;
+        padding: 10px;
+        background: #fef3c7;
+        border-left: 4px solid #f59e0b;
+        font-weight: 600;
+      }

@@ -1,0 +1,222 @@
+/* ================= PAGE ================= */
+
+.vp-page{
+  max-width:1000px;
+  margin:auto;
+  padding:20px;
+  font-family:Inter,system-ui,sans-serif;
+  background:#f4f7fb;
+  margin-top:60px;
+  color:#222;
+  }
+  
+  
+  /* ================= HEADER ================= */
+  
+  .vp-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  border-bottom:2px solid #000;
+  padding-bottom:8px;
+  margin-bottom:10px;
+  }
+  
+  .vp-left h1{
+  margin:0;
+  font-size:24px;
+  }
+  
+  .vp-left p{
+  margin:2px 0;
+  font-size:13px;
+  }
+  
+  .vp-right{
+  text-align:right;
+  font-size:14px;
+  }
+  
+  
+  /* ================= TITLE ================= */
+  
+  .vp-title{
+  text-align:center;
+  font-size:20px;
+  font-weight:700;
+  margin:8px 0;
+  letter-spacing:1px;
+  }
+  
+  
+  /* ================= SECTION ================= */
+  
+  .vp-section{
+  font-weight:600;
+  margin:8px 0 5px;
+  }
+  
+  
+  /* ================= SUPPLIER ================= */
+  
+  .vp-supplier{
+  display:flex;
+  justify-content:space-between;
+  font-size:14px;
+  margin-bottom:8px;
+  }
+  
+  
+  /* ================= TABLE ================= */
+  
+  .vp-table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:8px;
+  background:#fff;
+  }
+  
+  .vp-table th{
+  background:#000;
+  color:#fff;
+  padding:10px;
+  font-weight:600;
+  font-size:14px;
+  }
+  
+  .vp-table td{
+  padding:8px;
+  border-bottom:1px solid #e5e5e5;
+  font-size:14px;
+  }
+  
+  .vp-table tbody tr:nth-child(even){
+  background:#f8f8f8;
+  }
+  
+  /* ALIGNMENT */
+  
+  .vp-table th:nth-child(2),
+  .vp-table td:nth-child(2){
+  text-align:left;
+  }
+  
+  .vp-table th:not(:nth-child(2)),
+  .vp-table td:not(:nth-child(2)){
+  text-align:center;
+  }
+  
+  
+  /* ================= ITEMS TOTAL ================= */
+  
+  .vp-items-total{
+  display:flex;
+  justify-content:flex-end;
+  margin-top:6px;
+  font-size:14px;
+  font-weight:600;
+  }
+  
+  
+  /* ================= CHARGES ================= */
+  
+  .vp-charges{
+  display:flex;
+  justify-content:space-between;
+  margin-top:8px;
+  font-size:14px;
+  }
+  
+  .vp-charge{
+  display:flex;
+  gap:6px;
+  }
+  
+  
+  /* ================= GRAND TOTAL ================= */
+  
+  .vp-grand{
+  display:flex;
+  justify-content:flex-end;
+  font-size:16px;
+  font-weight:700;
+  margin-top:8px;
+  border-top:2px solid #000;
+  padding-top:6px;
+  }
+  
+  
+  /* ================= REMARKS ================= */
+  
+  .vp-remarks{
+  margin-top:10px;
+  font-size:14px;
+  }
+  
+  
+  /* ================= BUTTONS ================= */
+  
+  .vp-action{
+  display:flex;
+  gap:15px;
+  justify-content:center;
+  margin-top:15px;
+  }
+  
+  .vp-btn{
+  padding:10px 22px;
+  border:none;
+  border-radius:20px;
+  background:#111827;
+  color:#fff;
+  cursor:pointer;
+  font-weight:600;
+  }
+  
+  .vp-btn.print{
+  background:#059669;
+  }
+  
+  .vp-btn:hover{
+  opacity:.9;
+  }
+  
+  
+  /* ================= MOBILE ================= */
+  
+  @media(max-width:768px){
+  
+  .vp-header{
+  flex-direction:column;
+  gap:8px;
+  }
+  
+  .vp-right{
+  text-align:left;
+  }
+  
+  .vp-supplier{
+  flex-direction:column;
+  gap:4px;
+  }
+  
+  .vp-table{
+  display:block;
+  overflow-x:auto;
+  white-space:nowrap;
+  }
+  
+  .vp-charges{
+  flex-direction:column;
+  gap:5px;
+  }
+  
+  .vp-action{
+  flex-direction:column;
+  }
+  
+  .vp-btn{
+  width:100%;
+  }
+  
+  }

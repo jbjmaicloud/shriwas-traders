@@ -1,0 +1,144 @@
+/* ================= PAGE ================= */
+.ac-page{
+    max-width:1200px;
+    margin:auto;
+    padding:30px 20px;
+    margin-top:60px;
+    font-family:Inter,system-ui,sans-serif;
+  }
+  
+  
+  /* ================= HEADER ================= */
+  .ac-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:25px;
+  }
+  
+  .ac-title{
+    flex:1;
+    text-align:center;
+    font-size:28px;
+    font-weight:700;
+    color:#1e293b;
+  }
+  
+  
+  /* ================= BUTTON ================= */
+  .ac-btn{
+    border:none;
+    padding:12px 20px;
+    border-radius:12px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.25s;
+  }
+  
+  .ac-back{
+    background:#111;
+    color:white;
+  }
+  
+  .ac-back:hover{
+    background:#333;
+  }
+  
+  .ac-export{
+    background:#16a34a;
+    color:white;
+  }
+  
+  .ac-export:hover{
+    background:#15803d;
+  }
+  
+  
+  /* ================= TABLE ================= */
+  .ac-table-wrap{
+    overflow:auto;
+  }
+  
+  .ac-table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+  }
+  
+  .ac-table thead{
+    background:#0f172a;
+    color:white;
+  }
+  
+  .ac-table th{
+    padding:16px;
+    text-align:center;
+    font-size:14px;
+  }
+  
+  .ac-table td{
+    padding:14px;
+    border-bottom:1px solid #f1f5f9;
+    text-align:center;
+    color:#334155;
+  }
+  
+  .ac-table tbody tr:nth-child(even){
+    background:#fafcff;
+  }
+  
+  .ac-table tbody tr:hover{
+    background:#eef4ff;
+  }
+  
+  
+  /* ADDRESS ELLIPSIS */
+  .ac-address{
+    max-width:250px;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+  
+  
+  /* EMPTY / LOADING */
+  .ac-empty,
+  .ac-load{
+    text-align:center;
+    padding:40px;
+    font-weight:600;
+    color:#64748b;
+  }
+  
+  
+  /* ================= MOBILE ================= */
+  @media(max-width:768px){
+  
+    .ac-header{
+      flex-direction:column;
+    }
+  
+    .ac-title{
+      order:-1;
+    }
+  
+    .ac-table th,
+    .ac-table td{
+      font-size:13px;
+      padding:12px;
+    }
+  
+  }
+
+  .ac-left{
+    text-align:left !important;
+  }
+
+  .ac-left{
+    text-align:left !important;
+  }

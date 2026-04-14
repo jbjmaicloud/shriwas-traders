@@ -1,0 +1,311 @@
+/* ================= PAGE ================= */
+.ai-page{
+    padding:80px 20px;
+    max-width:1300px;
+   
+    font-family:Inter,system-ui;
+    }
+    
+    /* ================= TITLE ================= */
+    .ai-title{
+    text-align:center;
+    font-size:34px;
+    font-weight:800;
+    margin-bottom:30px;
+    background: linear-gradient(90deg,  #2563eb);
+    -webkit-background-clip:text;
+    color:transparent;
+    letter-spacing:.5px;
+    }
+    
+    /* ================= TABLE WRAPPER ================= */
+    .ai-table{
+    width:100%;
+    border-collapse:separate;
+    border-spacing:0;
+    overflow:hidden;
+    border-radius:16px;
+    background:#fff;
+    box-shadow:0 12px 35px rgba(0,0,0,.08);
+    }
+    
+    /* ================= HEADER ================= */
+    .ai-table thead{
+    position:sticky;
+    top:0;
+    z-index:1;
+    }
+    
+    .ai-table th{
+    background:linear-gradient(180deg,#375a64,#2b4952);
+    color:#fff;
+    padding:16px;
+    font-weight:600;
+    font-size:15px;
+    text-transform:uppercase;
+    letter-spacing:.5px;
+    border-right:1px solid rgba(255,255,255,.1);
+    }
+    
+    .ai-table th:last-child{
+    border-right:none;
+    }
+    
+    /* ================= BODY ================= */
+    .ai-table td{
+    padding:15px;
+    text-align:center;
+    font-size:15px;
+    border-bottom:1px solid #edf2f7;
+    transition:.2s;
+    }
+    
+    /* zebra rows */
+    .ai-table tbody tr:nth-child(even){
+    background:#f8fafc;
+    }
+    
+    /* hover */
+    .ai-table tbody tr:hover{
+    background:#e8f1ff;
+    transform:scale(1.002);
+    }
+    
+    /* ================= LINK ================= */
+    .ai-link{
+    color:#2563eb;
+    font-weight:600;
+    cursor:pointer;
+    transition:.2s;
+    }
+    
+    .ai-link:hover{
+    color:#1d4ed8;
+    text-decoration:underline;
+    }
+    
+    /* ================= AMOUNT ================= */
+    .ai-amount{
+    color:#059669;
+    font-weight:700;
+    font-size:16px;
+    }
+    
+    /* ================= STATES ================= */
+    .ai-msg{
+    text-align:center;
+    margin-top:60px;
+    font-size:18px;
+    color:#64748b;
+    }
+    
+    .ai-msg.error{
+    color:#dc2626;
+    }
+    
+    /* ================= MOBILE ================= */
+    @media(max-width:900px){
+    
+    .ai-table thead{
+    display:none;
+    }
+    
+    .ai-table,
+    .ai-table tbody,
+    .ai-table tr,
+    .ai-table td{
+    display:block;
+    width:100%;
+    }
+    
+    .ai-table tr{
+    margin-bottom:16px;
+    border-radius:14px;
+    overflow:hidden;
+    box-shadow:0 6px 20px rgba(0,0,0,.06);
+    }
+    
+    .ai-table td{
+    text-align:right;
+    padding:14px 16px;
+    position:relative;
+    font-size:14px;
+    }
+    
+    .ai-table td::before{
+    content:attr(data-label);
+    position:absolute;
+    left:16px;
+    font-weight:600;
+    color:#475569;
+    text-align:left;
+    }
+    
+    .ai-link{
+    display:inline-block;
+    }
+    
+    .ai-amount{
+    font-size:17px;
+    }
+    }
+    
+    /* ================= SMALL MOBILE ================= */
+    @media(max-width:480px){
+    
+    .ai-title{
+    font-size:26px;
+    }
+    
+    .ai-page{
+    padding:25px 12px;
+    }
+    
+    .ai-table td{
+    font-size:13px;
+    }
+    }
+
+    /* ================= FILTER BAR ================= */
+
+.ai-filter{
+    display:flex;
+    gap:15px;
+    align-items:flex-end;
+    background:#f1f5f9;
+    padding:20px;
+    border-radius:16px;
+    margin-bottom:25px;
+    flex-wrap:wrap;
+  }
+  
+  .ai-search-wrap{
+    flex:1;
+    position:relative;
+  }
+  
+  .ai-search-wrap input{
+    width:100%;
+    padding:14px 14px 14px 40px;
+    border-radius:12px;
+    border:1px solid #d1d5db;
+    font-size:14px;
+  }
+  
+  .ai-search-icon{
+    position:absolute;
+    left:12px;
+    top:50%;
+    transform:translateY(-50%);
+    font-size:16px;
+    color:#64748b;
+  }
+  
+  .ai-date-wrap{
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+  }
+  
+  .ai-date-wrap input{
+    padding:12px;
+    border-radius:10px;
+    border:1px solid #d1d5db;
+    font-size:14px;
+  }
+  
+  .ai-empty{
+    text-align:center;
+    padding:25px;
+    color:#64748b;
+  }
+  
+  @media(max-width:768px){
+    .ai-filter{
+      flex-direction:column;
+      align-items:stretch;
+    }
+  }
+
+  /* ===== CENTER HEADINGS ===== */
+.ai-table th{
+    text-align:center;
+  }
+  
+  /* ===== CENTER ALL TABLE DATA ===== */
+  .ai-table td{
+    text-align:center;
+  }
+  
+  /* ===== OPTIONAL — PERFECT NUMBER ALIGN ===== */
+  .ai-table td{
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Cancelled row */
+
+.ai-row-cancelled{
+
+  color:#8b0000;
+  }
+  
+  /* hover effect */
+  
+  .ai-row-cancelled:hover{
+  background:#ffd6d6;
+  }
+  
+  /* cancel badge */
+  
+  .ai-cancel-badge{
+  margin-left:8px;
+  padding:2px 6px;
+  font-size:11px;
+  font-weight:600;
+  background:#e53935;
+  color:#fff;
+  border-radius:4px;
+  
+  }
+
+  /* ================= HEADER ALIGN ================= */
+
+/* ================= HEADER FIX ================= */
+
+.ai-header{
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* 🎯 PERFECT CENTER TITLE */
+.ai-title{
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+
+/* ✅ BUTTON RIGHT */
+.ai-export-btn{
+  margin-left: auto;
+}
+
+/* push button right properly */
+.ai-export-btn{
+  background:#16a34a;
+  color:#fff;
+  border:none;
+  padding:10px 18px;
+  border-radius:10px;
+  font-weight:600;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.ai-export-btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 14px rgba(0,0,0,.15);
+}

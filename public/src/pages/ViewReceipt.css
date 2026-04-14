@@ -1,0 +1,162 @@
+/* ================= PAGE ================= */
+
+.rv-page{
+    max-width:720px;
+    margin:auto;
+    padding:70px 20px;
+    font-family:"Segoe UI",Tahoma,sans-serif;
+    }
+    
+    /* ================= TITLE ================= */
+    
+    .rv-title{
+    text-align:center;
+    font-size:28px;
+    font-weight:700;
+    margin-bottom:30px;
+    color:#2a4b8d;
+    }
+    
+    /* ================= CARD ================= */
+    
+    .rv-card{
+    background:#fff;
+    border-radius:16px;
+    padding:30px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.08);
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+    border:1px solid #eef1f5;
+    }
+    
+    /* ================= ROW ================= */
+    
+    .rv-row{
+    display:grid;
+    grid-template-columns:180px 1fr;
+    align-items:center;
+    padding:14px 0;
+    border-bottom:1px dashed #e4e7ec;
+    font-size:16px;
+    gap:10px;
+    }
+    
+    .rv-row span{
+    color:#6b7280;
+    font-weight:500;
+    }
+    
+    .rv-row strong{
+    color:#111827;
+    font-weight:600;
+    }
+    
+    /* PARTY */
+    
+    .rv-party{
+    color:#1d4ed8;
+    }
+    
+    /* AMOUNT */
+    
+    .rv-amount{
+    color:#059669;
+    font-size:18px;
+    font-weight:700;
+    }
+    
+    /* ================= BUTTON AREA ================= */
+    
+    .rv-buttons{
+    margin-top:30px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:16px;
+    }
+    
+    .rv-buttons button{
+    height:50px;
+    border:none;
+    border-radius:10px;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.25s;
+    }
+    
+    /* DOWNLOAD */
+    
+    .rv-download{
+    background:linear-gradient(135deg,#3b82f6,#2563eb);
+    color:white;
+    }
+    
+    .rv-download:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 18px rgba(37,99,235,.35);
+    }
+    
+    /* PRINT */
+    
+    .rv-print{
+    background:linear-gradient(135deg,#22c55e,#16a34a);
+    color:white;
+    }
+    
+    .rv-print:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 18px rgba(22,163,74,.35);
+    }
+    
+    /* ================= STATES ================= */
+    
+    .rv-loading{
+    text-align:center;
+    padding:60px;
+    font-size:18px;
+    color:#6b7280;
+    }
+    
+    .rv-error{
+    text-align:center;
+    padding:60px;
+    color:#dc2626;
+    font-weight:600;
+    }
+    
+    /* ================= MOBILE ================= */
+    
+    @media(max-width:600px){
+    
+    .rv-page{
+    padding:30px 16px;
+    }
+    
+    .rv-card{
+    padding:22px;
+    }
+    
+    .rv-row{
+    grid-template-columns:1fr;
+    gap:4px;
+    font-size:14px;
+    }
+    
+    .rv-buttons{
+    grid-template-columns:1fr;
+    }
+    
+    .rv-title{
+    font-size:22px;
+    }
+    
+    }
+    
+    @media(max-width:420px){
+    
+    .rv-amount{
+    font-size:16px;
+    }
+    
+    }

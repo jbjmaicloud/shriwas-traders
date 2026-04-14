@@ -1,0 +1,569 @@
+/* ================= PAGE ================= */
+.invoice-page {
+  width: 210mm;
+  min-height: 297mm;
+  margin: auto;
+  padding: 18mm;
+  background: #fff;
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 12px;
+  color: #000;
+  margin-top: 60px;
+}
+
+/* ================= HEADER ================= */
+.invoice-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 2px solid #000;
+  padding-bottom: 8px;
+  margin-bottom: 14px;
+}
+
+.invoice-header h1 {
+  font-size: 24px;
+  margin: 0;
+  font-weight: 800;
+}
+
+.invoice-header p {
+  margin: 2px 0;
+  font-size: 12px;
+}
+
+.invoice-meta {
+  font-size: 11px;
+  text-align: right;
+}
+
+/* ================= SECTION ================= */
+.invoice-section h3 {
+  font-size: 13px;
+  font-weight: 800;
+  border-bottom: 1px solid #000;
+  margin: 14px 0 6px;
+}
+
+/* ================= CUSTOMER ================= */
+.form-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 8px;
+}
+
+.form-grid textarea {
+  grid-column: span 2;
+  height: 48px;
+}
+
+/* ================= INPUT = DOCUMENT LOOK ================= */
+.invoice-page input,
+.invoice-page textarea,
+.invoice-page select {
+  border: 1px solid #000;
+  padding: 6px 8px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 4px;
+  background: #fff;
+}
+
+/* Remove input chrome */
+.invoice-page input:focus,
+.invoice-page textarea:focus,
+.invoice-page select:focus {
+  outline: none;
+}
+
+/* ================= TABLE ================= */
+.invoice-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.invoice-table th,
+.invoice-table td {
+  border: 1px solid #000;
+  padding: 6px;
+  font-size: 11px;
+}
+
+.invoice-table th {
+  background: #f0f0f0;
+  font-weight: 800;
+}
+
+.invoice-table td:nth-child(2) {
+  text-align: left;
+}
+
+/* ================= SUMMARY ================= */
+/* ================= SUMMARY PANEL ================= */
+.invoice-summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr 260px;
+  gap: 14px;
+  margin-top: 16px;
+  align-items: flex-start;
+}
+
+/* INPUT BLOCKS */
+.invoice-summary > div:not(.summary-values) {
+  border-bottom: 1px dashed #000;
+  padding-bottom: 8px;
+}
+
+/* LABEL */
+.invoice-summary label {
+  display: block;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+/* INPUT STYLE */
+.invoice-summary input {
+  width: 100%;
+  padding: 7px 10px;
+  border: 1.6px solid #000;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: right;
+  background: #fff;
+}
+
+/* ================= TOTALS BOX ================= */
+.summary-values {
+  border-left: 3px solid #000;
+  padding-left: 12px;
+}
+
+.summary-values p {
+  display: flex;
+  justify-content: space-between;
+  margin: 6px 0;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.summary-values p:last-child {
+  margin-top: 8px;
+}
+
+/* PENDING / PAID */
+.summary-values .pending {
+  color: #b00000;
+}
+
+.summary-values .paid {
+  color: #006400;
+}
+
+/* ================= PRINT MODE ================= */
+@media print {
+  .invoice-summary input {
+    border: none;
+    padding: 0;
+  }
+
+  .invoice-summary > div:not(.summary-values) {
+    border: none;
+  }
+}
+
+
+/* ================= PAYMENT ================= */
+.inv-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+/* ================= BUTTON ================= */
+.invoice-actions button {
+  margin-top: 16px;
+  padding: 10px 34px;
+  background: #000;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* ================= PRINT ================= */
+@media print {
+  body {
+    background: #fff;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .invoice-page {
+    margin: 0;
+    padding: 12mm;
+  }
+}
+@media print {
+  input,
+  textarea,
+  select {
+    border: none;
+    padding-left: 0;
+  }
+}
+.invoice-page {
+  page-break-after: avoid;
+  page-break-before: avoid;
+  page-break-inside: avoid;
+}
+
+.invoice-table,
+.invoice-summary,
+.invoice-section {
+  page-break-inside: avoid;
+}
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
+/* ================= TOTAL + DISCOUNT ================= */
+/* ================= TOTAL + DISCOUNT (SWAPPED) ================= */
+.invoice-totals-row {
+  display: grid;
+  grid-template-columns: 260px 1fr; /* LEFT discount, RIGHT total */
+  gap: 24px;
+  align-items: end;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 2px solid #000;
+}
+
+/* Discount stays left */
+.discount-box {
+  order: 1;
+}
+
+/* Total goes right */
+.invoice-totals-row p {
+  order: 2;
+  text-align: right;
+  font-size: 16px;
+  font-weight: 900;
+}
+
+@media print {
+  .invoice-totals-row,
+  .inv-summary-grid {
+    page-break-inside: avoid;
+  }
+
+  input,
+  select {
+    border: none;
+    padding-left: 0;
+  }
+}
+@media (max-width: 768px) {
+  .invoice-totals-row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .inv-summary-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* ================= SUMMARY GRID ================= */
+.inv-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 per row */
+  gap: 18px 22px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px dashed #000;
+}
+
+/* Force last 2 fields to next row */
+.inv-summary-grid > div:nth-child(4),
+.inv-summary-grid > div:nth-child(5) {
+  grid-column: span 1;
+}
+
+/* Label */
+.inv-summary-grid label {
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  display: block;
+}
+
+/* Inputs */
+.inv-summary-grid input,
+.inv-summary-grid select {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1.6px solid #000;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* Right align numeric */
+.inv-summary-grid input[type="text"],
+.inv-summary-grid input[type="number"] {
+  text-align: right;
+}
+
+/* Pending highlight */
+.inv-summary-grid .pending {
+  color: #b00000;
+  font-weight: 800;
+}
+
+.inv-summary-grid .paid {
+  color: #006400;
+  font-weight: 800;
+}
+/* ================= DISCOUNT LABEL ================= */
+.discount-box label {
+  display: block;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+  color: #000;
+}
+
+/* ================= DISCOUNT INPUT ================= */
+.discount-box input {
+  width: 80%;
+  padding: 3px 1px;
+  border: 2px solid #000;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 800;
+  text-align: right;
+  background: #fff;
+}
+
+/* Subtle focus (screen only) */
+.discount-box input:focus {
+  outline: none;
+  box-shadow: inset 0 0 0 1px #000;
+}
+/* ================= REMARKS ================= */
+.invoice-section textarea {
+  width: 100%;
+  min-height: 90px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1.5px solid #d0d0d0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  resize: none;
+  background: #fafafa;
+  transition: all 0.25s ease;
+}
+
+.invoice-section textarea::placeholder {
+  color: #999;
+  font-weight: 500;
+}
+
+.invoice-section textarea:focus {
+  outline: none;
+  border-color: #ff9800;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(255, 152, 0, 0.25);
+}
+/* ================= PRINT (ONE PAGE ONLY) ================= */
+@media print {
+  body {
+    margin: 0;
+    padding: 0;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .invoice-page {
+    width: 210mm;
+    min-height: auto;
+    padding: 16mm;
+    margin: 0 auto;
+    box-shadow: none;
+    page-break-after: avoid;
+    page-break-before: avoid;
+    page-break-inside: avoid;
+  }
+
+  table,
+  tr,
+  td,
+  th {
+    page-break-inside: avoid !important;
+  }
+
+  section {
+    page-break-inside: avoid;
+  }
+}
+.invoice-total-right {
+  text-align: right;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 2px solid #000;
+
+  font-size: 12px;          /* base small size */
+  font-weight: 600;
+}
+
+/* Total amount line */
+.invoice-total-right h4 {
+  margin: 0;
+  font-size: 14px;          /* slightly bigger than words */
+  font-weight: 700;
+}
+
+/* Amount in words */
+.amount-words {
+  margin-top: 4px;
+  font-size: 10.5px;        /* small & clean */
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+/* Optional bold helper */
+.demo {
+  font-weight: 700;
+}
+
+
+
+.inv-readonly {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #f9f9f9;
+}
+
+.inv-readonly.textarea {
+  min-height: 60px;
+}
+/* ================= AUTOCOMPLETE ================= */
+.autocomplete {
+  position: relative;
+}
+
+.autocomplete-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+  max-height: 220px;
+  overflow-y: auto;
+  z-index: 9999;
+  margin-top: 4px;
+}
+
+.autocomplete-list li {
+  padding: 10px 14px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.autocomplete-list li:hover {
+  background: #fff3cd;
+}
+
+.autocomplete-list strong {
+  font-weight: 700;
+}
+
+.autocomplete-list span {
+  font-size: 12px;
+  color: #666;
+}
+/* ================= CUSTOMER FORM GRID FIX ================= */
+.form-grid {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important; /* equal width */
+  gap: 12px 16px !important; /* reduce big gaps */
+  align-items: start !important;
+}
+
+/* Make inputs full width */
+.form-grid input,
+.form-grid textarea {
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* Address takes full row */
+.form-grid textarea {
+  grid-column: 1 / -1 !important;
+}
+
+.invoice-page {
+  width: 210mm !important;
+  min-height: auto !important;
+
+  padding: 12mm !important;
+  box-sizing: border-box !important;
+}
+/* ================= FORCE SINGLE PAGE PDF ================= */
+.invoice-page,
+.invoice-section,
+.invoice-table,
+.invoice-total-right,
+.inv-summary-grid {
+  page-break-inside: avoid !important;
+  break-inside: avoid !important;
+}
+
+table,
+tr,
+td,
+th {
+  page-break-inside: avoid !important;
+}
+
+/* Prevent accidental extra page */
+@media print {
+  html, body {
+    height: auto !important;
+    overflow: hidden !important;
+  }
+
+  .invoice-page {
+    page-break-after: avoid !important;
+  }
+}
+@media print {
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+  }
+
+  .invoice-page {
+    margin-top: 0 !important;
+  }
+}

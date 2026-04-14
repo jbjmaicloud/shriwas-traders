@@ -1,0 +1,119 @@
+.pending-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg,#eef2ff,#f8fafc);
+    padding: 20px;
+  }
+  
+  .pending-container {
+    max-width: 900px;
+    margin: auto;
+  }
+  
+  .pending-top {
+    position: relative;
+    text-align: center;
+    margin-bottom: 25px;
+  }
+  
+  .pending-title {
+    font-size: 28px;
+    font-weight: 700;
+  }
+  
+  .date-box {
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+  
+  .pending-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+  }
+  
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 15px;
+  }
+  
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 15px;
+    margin-top: 20px;
+  }
+  
+  .field {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .field input, .field textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+  }
+  
+  .error {
+    color: red;
+    font-size: 12px;
+  }
+  
+  .submit-btn {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 10px;
+  }
+  
+  @media(max-width:600px){
+    .date-box{
+      position: static;
+      margin-top:10px;
+    }
+  }
+
+  .suggest-wrapper {
+    position: relative;
+  }
+  
+  .suggestion-box {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    z-index: 1000;
+    max-height: 220px;
+    overflow-y: auto;
+    margin-top: 5px;
+  }
+  
+  .suggestion-item {
+    padding: 10px;
+    cursor: pointer;
+    border-bottom: 1px solid #f1f1f1;
+  }
+  
+  .suggestion-item:hover {
+    background: #f8fafc;
+  }
+  
+  .suggestion-item strong {
+    display: block;
+    font-size: 14px;
+  }
+  
+  .suggestion-item p {
+    font-size: 12px;
+    color: #64748b;
+    margin: 0;
+  }

@@ -1,0 +1,151 @@
+.ps-page{
+    max-width:1100px;
+    margin:auto;
+    padding:40px 20px;
+    font-family:Inter,system-ui,sans-serif;
+    margin-top: 50px;
+    }
+    
+    /* TITLE */
+    
+    .ps-title{
+    text-align:center;
+    font-size:34px;
+    font-weight:700;
+    color:#1f3a8a;
+    }
+    
+    .ps-sub{
+    text-align:center;
+    color:#666;
+    margin-bottom:30px;
+    }
+    
+    
+    /* SEARCH BAR */
+    
+    .ps-search{
+    display:flex;
+    gap:12px;
+    background:#f4f7ff;
+    padding:16px;
+    border-radius:16px;
+    box-shadow:0 4px 16px rgba(0,0,0,.06);
+    margin-bottom:25px;
+    }
+    
+    .ps-search input{
+    flex:1;
+    padding:15px;
+    border-radius:12px;
+    border:1px solid #d6dbe7;
+    font-size:15px;
+    outline:none;
+    transition:.2s;
+    }
+    
+    .ps-search input:focus{
+    border-color:#3b82f6;
+    box-shadow:0 0 0 2px rgba(59,130,246,.15);
+    }
+    
+    .ps-search button{
+    background:#2563eb;
+    color:#fff;
+    border:none;
+    padding:14px 28px;
+    border-radius:12px;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.25s;
+    }
+    
+    .ps-search button:hover{
+    background:#1d4ed8;
+    }
+    
+    
+    /* TABLE */
+    
+    .ps-table{
+    border-radius:14px;
+    overflow:hidden;
+    background:#fff;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+    }
+    
+    .ps-head,
+    .ps-row{
+    display:grid;
+    grid-template-columns:60px 1.2fr 1.5fr 150px 150px;
+    padding:15px;
+    align-items:center;
+    }
+    
+    .ps-head{
+    background:linear-gradient(135deg,#1f2937,#111827);
+    color:#fff;
+    font-weight:600;
+    }
+    
+    .ps-row{
+    border-top:1px solid #eef1f5;
+    cursor:pointer;
+    transition:.2s;
+    }
+    
+    .ps-row:nth-child(even){
+    background:#f9fafc;
+    }
+    
+    .ps-row:hover{
+    background:#eef4ff;
+    transform:scale(1.003);
+    }
+    
+    
+    /* MESSAGES */
+    
+    .ps-msg{
+    padding:30px;
+    text-align:center;
+    color:#777;
+    }
+    
+    .ps-msg.error{
+    color:#dc2626;
+    font-weight:600;
+    }
+    
+    
+    /* MOBILE */
+    
+    @media(max-width:768px){
+    
+    .ps-head{
+    display:none;
+    }
+    
+    .ps-row{
+    grid-template-columns:1fr;
+    gap:8px;
+    margin:12px;
+    border-radius:12px;
+    border:1px solid #e5e7eb;
+    box-shadow:0 4px 12px rgba(0,0,0,.07);
+    }
+    
+    .ps-row span{
+    display:flex;
+    justify-content:space-between;
+    font-size:14px;
+    }
+    
+    .ps-row span::before{
+    content:attr(data-label);
+    font-weight:600;
+    color:#6b7280;
+    }
+    
+    }

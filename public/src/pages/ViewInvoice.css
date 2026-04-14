@@ -1,0 +1,714 @@
+.vi-title{
+    font-size:28px;
+    font-weight:800;
+    margin:0;
+    letter-spacing:.5px;
+    }
+
+    .vi-header{
+      display:flex;
+      justify-content:space-between;
+      align-items:flex-start;
+      }
+
+      .vi-meta{
+        width:30%;
+        text-align:right;
+        font-size:14px;
+        }
+
+        .vi-center{
+          width:30%;
+          text-align:center;
+          font-weight:700;
+          letter-spacing:1px;
+          margin-top:4px;
+          }
+    
+    .vi-address{
+    font-size:14px;
+    color:#333;
+    }
+
+    .vi-address{
+      margin:2px 0 0 0;   /* remove gap after mobile */
+      line-height:1.3;
+      }
+    
+    .vi-section{
+    margin-top:22px;
+    font-weight:700;
+    font-size:18px;
+    border-bottom:2px solid #444;
+    padding-bottom:5px;
+    }
+
+    .vi-line{
+      border-bottom:1px solid #000;
+      margin-top:2px;   /* immediate line after mobile */
+      }
+    
+    /* BILL GRID */
+    .vi-bill{
+    display:grid;
+    grid-template-columns:repeat(4,minmax(120px,1fr));
+    gap:12px 40px;
+    margin-top:18px;
+    font-size:15px;
+    }
+    
+    .vi-bill div{
+    white-space:nowrap;
+    }
+    
+    .vi-bill span{
+    font-weight:600;
+    margin-right:6px;
+    }
+    
+    /* TABLE HEADER */
+    .vi-table th{
+    background:#111;
+    color:#fff;
+    padding:12px;
+    font-weight:700;
+    }
+    
+    /* TABLE ROW */
+    .vi-table td{
+    padding:12px;
+    border-bottom:1px solid #e5e5e5;
+    }
+    
+    /* TOTAL */
+    .vi-total{
+    display:flex;
+    justify-content:space-between;
+    margin-top:22px;
+    font-size:15px;
+    }
+    
+    .vi-grand{
+    font-size:20px;
+    font-weight:800;
+    }
+    
+    /* PRINT SAFE */
+    @media print{
+    
+    .vi-page{
+    padding:0;
+    box-shadow:none;
+    }
+    
+    .vi-print{
+    display:none;
+    }
+    
+    body{
+    background:white;
+    }
+    
+    }
+    
+
+.vi-page{
+    max-width:1000px;
+    margin:auto;
+    padding:80px;
+    font-family:Arial;
+    background:#fff;
+    }
+    
+    .vi-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    }
+    
+    .vi-meta{
+    text-align:right;
+    }
+    
+    .vi-line{
+    border-bottom:1px solid #888;
+   
+    }
+    
+    .vi-section{
+    margin-top:10px;
+    font-weight:700;
+    }
+    .vi-section{
+      margin:4px 0 4px 0;   /* remove default large gap */
+    
+      }
+    .vi-customer{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    margin-top:10px;
+    }
+
+    .vi-customer div{
+      margin:0;
+      padding:0;
+      }
+      
+      .vi-customer .full{
+      grid-column:1 / span 2;
+      }
+    
+    .vi-customer .full{
+    grid-column:1/3;
+    }
+    
+    .vi-table{
+      width:100%;
+      border-collapse:collapse;
+      margin-top:10px;
+      font-size:14px;
+      }
+      
+      .vi-table th{
+      background:#000;
+      color:#fff;
+      padding:8px;
+      text-align:left;
+      }
+      
+      .vi-table td{
+      padding:8px;
+      border-bottom:1px solid #ddd;
+      }
+      
+      /* Column Alignments */
+      
+      .vi-table th:nth-child(1),
+      .vi-table td:nth-child(1){
+      text-align:center;
+      width:40px;
+      }
+      
+      .vi-table th:nth-child(2),
+      .vi-table td:nth-child(2){
+      text-align:left;
+      }
+      
+      .vi-table th:nth-child(3),
+      .vi-table td:nth-child(3){
+      text-align:center;
+      width:80px;
+      }
+      
+      .vi-table th:nth-child(4),
+      .vi-table td:nth-child(4){
+      text-align:center;
+      width:100px;
+      }
+      
+      .vi-table th:nth-child(5),
+      .vi-table td:nth-child(5){
+      text-align:center;
+      width:120px;
+      }
+
+      .vi-table tbody tr:hover{
+        background:#f5f5f5;
+        }
+    
+    .vi-total{
+    display:flex;
+    justify-content:space-between;
+    margin-top:20px;
+    font-weight:600;
+    }
+    
+    .vi-grand{
+    font-size:18px;
+    font-weight:700;
+    }
+    
+    .vi-bill{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px 30px;
+    margin-top:15px;
+    }
+    
+    .vi-print{
+    text-align:center;
+    margin-top:25px;
+    }
+    
+    .vi-print button{
+    padding:10px 22px;
+    background:#111;
+    color:#fff;
+    border:none;
+    cursor:pointer;
+    border-radius:6px;
+    }
+    
+    .vi-msg{
+    text-align:center;
+    margin-top:100px;
+    font-size:20px;
+    }
+    
+    .vi-msg.error{
+    color:red;
+    }
+    
+    @media print{
+    .no-print{
+    display:none;
+    }
+    }
+
+    .vi-payment-box{
+margin-top:20px;
+display:flex;
+gap:10px;
+align-items:center;
+flex-wrap:wrap;
+}
+
+.vi-payment-box input,
+.vi-payment-box select{
+padding:8px 12px;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+.vi-payment-box button{
+padding:8px 18px;
+border:none;
+background:#111;
+color:#fff;
+border-radius:6px;
+cursor:pointer;
+}
+
+.vi-payment-box button:hover{
+background:#333;
+}
+/* PAYMENT TABLE */
+.payment-table{
+  width:100%;
+  margin-top:10px;
+  font-size:14px;
+  }
+  
+  /* HEADER */
+  .pay-head{
+  display:grid;
+  grid-template-columns:60px 140px 120px 120px 1fr;
+  background:#000;
+  color:#fff;
+  padding:8px 10px;
+  font-weight:600;
+  }
+  
+  /* ROWS */
+  .pay-row-table{
+  display:grid;
+  grid-template-columns:60px 140px 120px 120px 1fr;
+  padding:8px 10px;
+  border-bottom:1px solid #ddd;
+  }
+  
+  /* ALIGNMENTS */
+  .pay-head span:nth-child(1),
+  .pay-row-table span:nth-child(1){
+  text-align:center;
+  }
+  
+  .pay-head span:nth-child(2),
+  .pay-row-table span:nth-child(2){
+  text-align:left;
+  }
+  
+  .pay-head span:nth-child(3),
+  .pay-row-table span:nth-child(3){
+  text-align:center;
+  }
+  
+  .pay-head span:nth-child(4),
+  .pay-row-table span:nth-child(4){
+  text-align:center;
+  }
+  
+  .pay-head span:nth-child(5),
+  .pay-row-table span:nth-child(5){
+  text-align:left;
+  }
+  
+  /* Amount highlight */
+  .amt{
+  font-weight:600;
+  }
+  
+  /* Hover */
+  .pay-row-table:hover{
+  background:#f7f7f7;
+  }
+
+  .payment-table{
+    border-top:1px solid #ddd;
+    }
+    
+    /* add payment box */
+    .vi-payment-box{
+    margin-top:25px;
+    padding:18px;
+    border-radius:12px;
+    background:#fafafa;
+    border:1px solid #e0e0e0;
+    }
+    
+    .pay-form{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr auto;
+    gap:10px;
+    margin-top:10px;
+    }
+    
+    .pay-form input,
+    .pay-form select{
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    font-size:14px;
+    }
+    
+    .pay-form button{
+    background:#111;
+    color:#fff;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:600;
+    }
+    
+    .pay-form button:hover{
+    background:#333;
+    }
+    @media print {
+        .no-pdf {
+          display: none !important;
+        }
+      }
+      .pdfinv-wrapper{
+        width: 210mm;
+        background: white;
+        padding: 20px;
+      }
+      
+      @media (max-width:768px){
+        .pdfinv-wrapper{
+          width: 100%;
+          padding: 15px;
+        }
+      }
+      #invoice-pdf{
+        overflow: visible !important;
+      }
+      
+      .vi-header,
+      .vi-customer,
+      .vi-bill,
+      .vi-total{
+        page-break-inside: avoid;
+      }
+      
+      table{
+        page-break-inside: auto;
+      }
+      
+      tr{
+        page-break-inside: avoid;
+      }
+      .pdfinv-buttons{
+        display:flex;
+        gap:10px;
+        margin-top:15px;
+      }
+      
+      .pdfinv-buttons button{
+        padding:10px 20px;
+        font-weight:600;
+        border:2px solid black;
+        background:white;
+        cursor:pointer;
+        transition:.2s;
+      }
+      
+      .pdfinv-buttons button:hover{
+        background:black;
+        color:white;
+      }
+      .first-payment{
+        background:#e8f5e9;
+        padding:12px;
+        margin:15px 0;
+        border-left:4px solid #2e7d32;
+        font-weight:600;
+        }
+
+        /* ================= PAYMENT TABLE ================= */
+
+.payment-table{
+  border:1px solid #e2e2e2;
+  border-radius:10px;
+  overflow:hidden;
+  margin-top:10px;
+  font-size:14px;
+}
+
+/* header */
+.pay-head{
+  display:grid;
+  grid-template-columns:60px 150px 150px 150px 1fr;
+  background:#111;
+  color:#fff;
+  font-weight:600;
+  padding:10px 15px;
+}
+
+/* rows */
+.pay-row-table{
+  display:grid;
+  grid-template-columns:60px 150px 150px 150px 1fr;
+  padding:10px 15px;
+  border-top:1px solid #eee;
+  align-items:center;
+}
+
+/* zebra */
+.pay-row-table:nth-child(even){
+  background:#fafafa;
+}
+
+/* hover */
+.pay-row-table:hover{
+  background:#f2f7ff;
+  transition:.2s;
+}
+
+/* amount highlight */
+.amt{
+  font-weight:700;
+  color:#1a73e8;
+}
+
+/* responsive */
+@media(max-width:700px){
+
+.pay-head,
+.pay-row-table{
+  grid-template-columns:40px 110px 120px 100px 1fr;
+  font-size:12px;
+}
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 1024px) {
+  .vi-page {
+    padding: 40px 25px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .vi-page {
+    padding: 25px 15px;
+  }
+
+  /* Header stack */
+  .vi-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .vi-meta {
+    text-align: left;
+  }
+
+  /* Customer section stack */
+  .vi-customer {
+    grid-template-columns: 1fr;
+  }
+
+  .vi-customer .full {
+    grid-column: auto;
+  }
+
+  /* Billing grid 2 columns */
+  .vi-bill {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Total section stack */
+  .vi-total {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  /* Payment input full width */
+  .vi-payment-box {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .vi-payment-box input,
+  .vi-payment-box select,
+  .vi-payment-box button {
+    width: 100%;
+  }
+
+  .pdfinv-buttons {
+    flex-direction: column;
+  }
+
+  .pdfinv-buttons button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .pay-head,
+  .pay-row-table {
+    grid-template-columns: 40px 100px 100px 90px 1fr;
+    font-size: 12px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .pay-head,
+  .pay-row-table {
+    grid-template-columns: 30px 90px 90px 80px 1fr;
+    font-size: 11px;
+    padding: 8px 10px;
+  }
+
+}
+
+@media (max-width: 400px) {
+
+  .vi-title {
+    font-size: 20px;
+  }
+
+  .vi-section {
+    font-size: 16px;
+  }
+
+  .vi-grand {
+    font-size: 16px;
+  }
+
+  .vi-address {
+    font-size: 12px;
+  }
+
+}
+
+@media print {
+
+  body * {
+    visibility: hidden;
+  }
+
+  #invoice-pdf,
+  #invoice-pdf * {
+    visibility: visible;
+  }
+
+  #invoice-pdf {
+    position:absolute;
+    left:0;
+    top:0;
+    width:100%;
+  }
+
+  .no-print{
+    display:none !important;
+  }
+}
+
+.vi-customer{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top:10px;
+  }
+  
+  .vi-customer .full{
+  grid-column: 1 / -1;
+  }
+
+  .vi-table .left{
+    text-align:left;
+    }
+
+    /* ================= BUTTON CONTAINER ================= */
+
+.invpdf-buttons{
+  display:flex;
+  gap:16px;
+  margin-top:25px;
+  }
+  
+  /* COMMON BUTTON STYLE */
+  
+  .invpdf-buttons button{
+  flex:1;
+  height:50px;
+  border:none;
+  border-radius:10px;
+  font-size:15px;
+  font-weight:600;
+  cursor:pointer;
+  transition:all .25s ease;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  }
+  
+  /* DOWNLOAD BUTTON */
+  
+  .invpdf-download{
+  background:linear-gradient(135deg,#3b82f6,#2563eb);
+  color:white;
+  }
+  
+  .invpdf-download:hover{
+  transform:translateY(-2px);
+  box-shadow:0 8px 18px rgba(37,99,235,.35);
+  }
+  
+  /* PRINT BUTTON */
+  
+  .invpdf-print{
+  background:linear-gradient(135deg,#22c55e,#16a34a);
+  color:white;
+  }
+  
+  .invpdf-print:hover{
+  transform:translateY(-2px);
+  box-shadow:0 8px 18px rgba(22,163,74,.35);
+  }
+  
+  /* MOBILE */
+  
+  @media(max-width:600px){
+  
+  .invpdf-buttons{
+  flex-direction:column;
+  }
+  
+  }

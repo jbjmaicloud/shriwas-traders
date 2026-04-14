@@ -1,0 +1,252 @@
+:root {
+  --primary: #ff9800;
+  --primary-dark: #f57c00;
+  --text-dark: #1f2937;
+  --text-light: #6b7280;
+}
+
+/* SECTION */
+.prd-section {
+  padding: 100px 16px;
+  background: linear-gradient(to bottom, #fff7ed, #f1f5f9);
+}
+
+/* HEADER */
+.prd-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.prd-title {
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  font-weight: 900;
+}
+
+.prd-title span {
+  background: linear-gradient(135deg, #ff9800, #ffb703);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.prd-subtitle {
+  margin-top: 6px;
+  font-size: 1rem;
+  color: var(--text-light);
+}
+
+/* SEARCH */
+.prd-search-outer {
+  margin-top: 30px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.prd-search-inner {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 50px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+.prd-search-icon {
+  padding: 0 16px;
+  font-size: 18px;
+}
+
+.prd-search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 14px;
+  font-size: 1rem;
+}
+
+.prd-search-btn {
+  padding: 0 22px;
+  border: none;
+  background: var(--primary);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* GRID */
+.prd-grid {
+  max-width: 1400px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+/* CARD */
+.prd-card {
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  transition: 0.3s ease;
+}
+
+.prd-card:hover {
+  transform: translateY(-6px);
+}
+
+/* IMAGE */
+.prd-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+/* BODY */
+.prd-body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.prd-body h5 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.prd-meta {
+  font-size: 0.85rem;
+  color: var(--text-light);
+  margin-bottom: 10px;
+}
+
+.prd-desc {
+  font-size: 0.9rem;
+  color: var(--text-light);
+  margin-bottom: auto;
+}
+
+/* FOOTER */
+.prd-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.price {
+  font-weight: 800;
+  color: var(--primary-dark);
+}
+
+/* BUTTON */
+.prd-btn {
+  padding: 8px 16px;
+  border-radius: 30px;
+  border: none;
+  background: var(--primary);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* QTY BOX */
+.qty-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.qty-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: none;
+  background: var(--primary);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.qty-input {
+  width: 60px;
+  text-align: center;
+  padding: 6px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .prd-card img {
+    height: 200px;
+  }
+
+  .prd-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .prd-btn {
+    width: 100%;
+  }
+
+  .qty-box {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .prd-card img {
+    height: 170px;
+  }
+
+  .prd-search-inner {
+    flex-direction: column;
+    border-radius: 16px;
+  }
+
+  .prd-search-btn {
+    width: 100%;
+    padding: 10px;
+  }
+}
+/* ================= MANUAL QTY ================= */
+
+.manual-qty-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.manual-qty-input {
+  width: 90px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  text-align: center;
+  font-weight: 600;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.manual-qty-input:focus {
+  border-color: #ff9800;
+  box-shadow: 0 0 0 3px rgba(255, 152, 0, 0.2);
+}
+
+/* Remove number arrows (Chrome) */
+.manual-qty-input::-webkit-outer-spin-button,
+.manual-qty-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+.manual-qty-input[type="number"] {
+  -moz-appearance: textfield;
+}

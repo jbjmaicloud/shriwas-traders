@@ -1,0 +1,353 @@
+/* ================= PAGE ================= */
+
+.pay-page{
+    max-width:1200px;
+    margin:auto;
+    padding:70px 20px;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    }
+    
+    /* ================= TITLE ================= */
+    
+    .pay-title{
+    text-align:center;
+    font-size:32px;
+    font-weight:700;
+    color:#2a4b8d;
+    margin-bottom:30px;
+    }
+    
+    /* ================= SEARCH BAR ================= */
+    
+    .pay-search{
+
+        display:flex;
+        align-items:flex-end;
+        gap:16px;
+        background:#eef1f5;
+        padding:18px;
+        border-radius:14px;
+        margin-bottom:30px;
+        box-shadow:0 5px 15px rgba(0,0,0,0.05);
+        flex-wrap:wrap;
+        
+        }
+    
+    /* SEARCH INPUT */
+    
+    .search-input{
+
+        flex:1;
+        min-width:250px;
+        padding:14px 16px;
+        border-radius:10px;
+        border:1px solid #d5d9df;
+        font-size:15px;
+        outline:none;
+        background:white;
+        
+        }
+    
+    .pay-search input[type="text"]:focus{
+    
+    border-color:#4c8bf5;
+    box-shadow:0 0 0 3px rgba(76,139,245,0.1);
+    
+    }
+
+    .search-btn{
+
+        background:#2a66f5;
+        color:white;
+        border:none;
+        padding:12px 20px;
+        border-radius:10px;
+        font-size:14px;
+        font-weight:600;
+        cursor:pointer;
+        transition:.2s;
+        
+        }
+        
+        .search-btn:hover{
+        
+        background:#1e4fd6;
+        
+        }
+    
+    /* DATE BOX */
+    
+    .date-box{
+    
+    display:flex;
+    flex-direction:column;
+    gap:4px;
+    
+    }
+    
+    .date-box label{
+    
+    font-size:13px;
+    font-weight:600;
+    color:#444;
+    
+    }
+    
+    .date-box input{
+
+        padding:12px 14px;
+        border-radius:8px;
+        border:1px solid #ccc;
+        font-size:14px;
+        min-width:160px;
+        
+        }
+    
+    .date-box input:focus{
+    
+    border-color:#4c8bf5;
+    outline:none;
+    
+    }
+    
+    /* ================= TABLE ================= */
+    
+    .pay-table{
+    
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+    
+    }
+    
+    /* TABLE HEADER */
+    
+    .pay-table thead{
+    
+    background:linear-gradient(90deg,#395d63,#2f4e53);
+    color:white;
+    
+    }
+    
+    .pay-table th{
+    
+    padding:16px 12px;
+    font-size:15px;
+    font-weight:600;
+    text-align:center;
+    
+    }
+    
+    /* TABLE BODY */
+    
+    .pay-table td{
+    
+    padding:15px 12px;
+    text-align:center;
+    font-size:15px;
+    border-bottom:1px solid #eef0f2;
+    
+    }
+    
+    /* ROW HOVER */
+    
+    .pay-table tbody tr{
+    
+    transition:0.2s;
+    
+    }
+    
+    .pay-table tbody tr:hover{
+    
+    background:#f5f9ff;
+    
+    }
+    
+    /* CLICKABLE PAYMENT NUMBER */
+    
+    .pay-table a{
+    
+    color:#2a66f5;
+    font-weight:600;
+    text-decoration:none;
+    
+    }
+    
+    .pay-table a:hover{
+    
+    text-decoration:underline;
+    
+    }
+    
+    /* AMOUNT STYLE */
+    
+    .amt{
+    
+    color:#0c8a5c;
+    font-weight:700;
+    font-size:16px;
+    
+    }
+    
+    /* ================= EMPTY STATE ================= */
+    
+    .no-data{
+    
+    text-align:center;
+    padding:40px;
+    color:#777;
+    
+    }
+    
+    /* ================= MOBILE ================= */
+    
+    @media(max-width:900px){
+    
+    .pay-search{
+    
+    flex-direction:column;
+    align-items:stretch;
+    
+    }
+    
+    .date-box{
+    
+    width:100%;
+    
+    }
+    
+    }
+    
+    /* SMALL SCREEN TABLE SCROLL */
+    
+    @media(max-width:700px){
+    
+    .pay-table{
+    
+    display:block;
+    overflow-x:auto;
+    
+    }
+    
+    .pay-title{
+    
+    font-size:26px;
+    
+    }
+    
+    }
+
+    /* Party Name Left Align */
+
+.pay-table td.party{
+    text-align:left;
+    font-weight:600;
+    color:#2f3b52;
+    }
+
+    @media(max-width:600px){
+
+        .pay-table th,
+        .pay-table td{
+        font-size:13px;
+        padding:10px;
+        }
+        
+        .pay-title{
+        font-size:22px;
+        }
+        
+        }
+       
+
+            /* Party Name Column Alignment */
+
+.pay-table th.party,
+.pay-table td.party{
+text-align:left;
+
+
+}
+
+@media(max-width:900px){
+
+    .pay-search{
+    
+    flex-direction:column;
+    align-items:stretch;
+    
+    }
+    
+    .search-input,
+    .date-box input,
+    .search-btn{
+    
+    width:100%;
+    
+    }
+    
+    }
+
+    .pay-search{
+        display:flex;
+        align-items:flex-end;
+        gap:16px;
+        background:#eef1f5;
+        padding:18px;
+        border-radius:14px;
+        margin-bottom:30px;
+        box-shadow:0 5px 15px rgba(0,0,0,0.05);
+        flex-wrap:wrap;
+        }
+        
+        .pay-search-input{
+        flex:1;
+        min-width:260px;
+        padding:14px 16px;
+        border-radius:10px;
+        border:1px solid #d5d9df;
+        font-size:15px;
+        background:white;
+        }
+        
+        .pay-search-btn{
+        background:#2a66f5;
+        color:white;
+        border:none;
+        padding:12px 22px;
+        border-radius:10px;
+        font-size:14px;
+        font-weight:600;
+        cursor:pointer;
+        transition:.2s;
+        }
+        
+        .pay-search-btn:hover{
+        background:#1e4fd6;
+        }
+        
+        .date-box input{
+        padding:12px 14px;
+        border-radius:8px;
+        border:1px solid #ccc;
+        font-size:14px;
+        min-width:160px;
+        }
+        
+        @media(max-width:900px){
+        
+        .pay-search{
+        flex-direction:column;
+        align-items:stretch;
+        }
+        
+        .pay-search-input,
+        .date-box input,
+        .pay-search-btn{
+        width:100%;
+        }
+        
+        }

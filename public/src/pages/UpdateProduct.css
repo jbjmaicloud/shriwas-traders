@@ -1,0 +1,282 @@
+/* ================= PAGE ================= */
+
+.pm-page{
+    max-width:1200px;
+    margin:auto;
+    padding:40px 20px;
+    font-family:Inter,system-ui;
+    margin-top:60px;
+  }
+  
+  .pm-title{
+    text-align:center;
+    font-size:32px;
+    font-weight:700;
+    margin-bottom:25px;
+    color:#1f2937;
+    text-transform:uppercase;
+  }
+  
+  
+  /* ================= SEARCH ================= */
+  
+  .pm-search{
+    width:100%;
+    padding:14px;
+    border-radius:12px;
+    border:1px solid #d6dbe7;
+    margin-bottom:20px;
+    font-size:15px;
+  }
+  
+  .pm-search:focus{
+    outline:none;
+    border-color:#2563eb;
+    box-shadow:0 0 0 3px rgba(37,99,235,.15);
+  }
+  
+  
+  /* ================= TABLE ================= */
+  
+  .pm-table{
+    background:#fff;
+    border-radius:14px;
+    overflow:hidden;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+  }
+  
+  /* FIXED GRID (8 columns) */
+  .pm-head,
+  .pm-row{
+    display:grid;
+    grid-template-columns:
+      60px
+      1.6fr
+      1fr
+      1fr
+      120px
+      120px
+      120px
+      140px;
+    padding:16px;
+    align-items:center;
+  }
+  
+  .pm-head{
+    background:#111827;
+    color:#fff;
+    font-weight:600;
+  }
+  
+  .pm-row{
+    border-top:1px solid #eef1f5;
+    transition:.2s;
+  }
+  
+  .pm-row:nth-child(even){
+    background:#fafbfc;
+  }
+  
+  .pm-row:hover{
+    background:#eef4ff;
+  }
+  
+  /* align last column right */
+  .pm-head span:last-child{
+    text-align:right;
+  }
+  
+  .pm-row span:last-child{
+    justify-content:flex-end;
+  }
+  
+  
+  /* ================= BUTTONS ================= */
+  
+  .pm-edit{
+    background:#2563eb;
+    color:#fff;
+    border:none;
+    padding:8px 16px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.2s;
+  }
+  
+  .pm-edit:hover{
+    background:#1d4ed8;
+  }
+  
+  .pm-delete{
+    background:#dc2626;
+    color:#fff;
+    border:none;
+    padding:8px 14px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.2s;
+  }
+  
+  .pm-delete:hover{
+    background:#b91c1c;
+  }
+  
+  .pm-actions-btn{
+    display:flex;
+    justify-content:flex-end;
+    gap:8px;
+  }
+  
+  
+  /* ================= MODAL ================= */
+  
+  /* ================= MODAL FIX ================= */
+
+.pm-modal{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.45);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    z-index:9999;
+    padding:20px;
+  }
+  
+  
+  /* MODAL BOX */
+  
+  .pm-box{
+    background:#fff;
+    width:100%;
+    max-width:420px;
+    max-height:95vh;            /* IMPORTANT */
+    overflow-y:auto;             /* IMPORTANT */
+    padding:28px 26px;
+    border-radius:18px;
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+    box-shadow:0 25px 60px rgba(0,0,0,.25);
+    animation:pop .25s ease;
+  }
+  
+  
+  /* Smooth Scrollbar */
+  
+  .pm-box::-webkit-scrollbar{
+    width:6px;
+  }
+  
+  .pm-box::-webkit-scrollbar-thumb{
+    background:#d1d5db;
+    border-radius:10px;
+  }
+  
+  @keyframes pop{
+    from{transform:scale(.9);opacity:0}
+    to{transform:scale(1);opacity:1}
+  }
+  
+  .pm-box h3{
+    margin-bottom:10px;
+    text-align:center;
+    color:#111827;
+  }
+  
+  
+  /* ================= FORM ================= */
+  
+  .pm-box label{
+    font-size:13px;
+    font-weight:600;
+    margin-top:10px;
+    color:#374151;
+  }
+  
+  .pm-box input{
+    padding:12px;
+    border-radius:10px;
+    border:1px solid #d1d5db;
+    font-size:14px;
+    margin-bottom:8px;
+  }
+  
+  .pm-box input:focus{
+    outline:none;
+    border-color:#2563eb;
+    box-shadow:0 0 0 3px rgba(37,99,235,.15);
+  }
+  
+  
+  /* ================= MODAL ACTIONS ================= */
+  
+  .pm-actions{
+    display:flex;
+    justify-content:flex-end;
+    gap:12px;
+    margin-top:10px;
+  }
+  
+  .pm-actions button{
+    padding:10px 18px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.2s;
+  }
+  
+  .pm-actions button:hover{
+    transform:translateY(-1px);
+  }
+  
+  .pm-actions .save{
+    background:#16a34a;
+    color:#fff;
+  }
+  
+  .pm-actions .save:hover{
+    background:#15803d;
+  }
+  
+  
+  /* ================= MESSAGE ================= */
+  
+  .pm-msg{
+    padding:20px;
+    text-align:center;
+    color:#64748b;
+    font-weight:600;
+  }
+  
+  
+  /* ================= MOBILE ================= */
+  
+  @media(max-width:768px){
+  
+    .pm-head{
+      display:none;
+    }
+  
+    .pm-row{
+      grid-template-columns:1fr;
+      gap:8px;
+      margin:12px;
+      border-radius:12px;
+      border:1px solid #e5e7eb;
+      box-shadow:0 4px 12px rgba(0,0,0,.07);
+    }
+  
+    .pm-row span{
+      display:flex;
+      justify-content:space-between;
+    }
+  
+    .pm-row span::before{
+      content:attr(data-label);
+      font-weight:600;
+      color:#6b7280;
+    }
+  
+  }

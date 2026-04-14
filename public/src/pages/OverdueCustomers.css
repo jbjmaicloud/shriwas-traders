@@ -1,0 +1,229 @@
+/* ================= PAGE ================= */
+.od-page{
+  max-width:1200px;
+  margin:auto;
+  padding:30px 20px;
+  margin-top:60px;
+  font-family:Inter,system-ui;
+}
+
+/* ================= HEADER ================= */
+.od-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:25px;
+  flex-wrap:wrap;
+  gap:10px;
+}
+
+.od-title{
+  flex:1;
+  text-align:center;
+  font-size:28px;
+  font-weight:700;
+}
+
+.od-btn{
+  background:#111;
+  color:white;
+  padding:12px 18px;
+  border:none;
+  border-radius:12px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.od-export{
+  background:#16a34a;
+}
+
+/* ================= FILTER SECTION ================= */
+.od-filter{
+  display:flex;
+  align-items:flex-end;
+  gap:20px;
+  flex-wrap:wrap;
+  margin-bottom:25px;
+  background:#f8fafc;
+  padding:18px;
+  border-radius:16px;
+}
+
+.od-filter input[type="text"]{
+  flex:1;
+  min-width:250px;
+  padding:12px 14px;
+  border-radius:12px;
+  border:1px solid #e2e8f0;
+  font-size:14px;
+}
+
+.od-date{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+
+.od-date label{
+  font-size:12px;
+  font-weight:600;
+  color:#64748b;
+}
+
+.od-date input{
+  padding:10px 12px;
+  border-radius:12px;
+  border:1px solid #e2e8f0;
+  font-size:14px;
+  min-width:160px;
+}
+
+/* ================= TABLE ================= */
+.od-table-wrap{
+  width:100%;
+  overflow-x:auto;
+}
+
+.od-table{
+  width:100%;
+  border-collapse:collapse;
+  background:#fff;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+  min-width:900px;
+}
+
+.od-table thead{
+  background:#0f172a;
+  color:#fff;
+}
+
+.od-table th,
+.od-table td{
+  padding:15px;
+  text-align:left;
+  font-size:14px;
+}
+
+.od-table tbody tr:nth-child(even){
+  background:#f8fafc;
+}
+
+.od-table tfoot{
+  background:#eef2ff;
+  font-weight:700;
+}
+
+/* ADDRESS WRAP PROPERLY */
+
+.od-address{
+  max-width:260px;
+  white-space:normal;
+  word-break:break-word;
+  line-height:1.4;
+}
+
+.od-pending{
+  color:#dc2626;
+  font-weight:700;
+}
+
+.od-load,
+.od-empty{
+  text-align:center;
+  padding:40px;
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+@media(max-width:992px){
+
+  .od-filter{
+    flex-direction:column;
+    align-items:stretch;
+  }
+
+  .od-filter input[type="text"]{
+    width:100%;
+  }
+
+  .od-date{
+    width:100%;
+  }
+
+  .od-date input{
+    width:100%;
+  }
+
+}
+
+@media(max-width:768px){
+
+  .od-header{
+    flex-direction:column;
+    align-items:stretch;
+    gap:15px;
+  }
+
+  .od-title{
+    font-size:22px;
+  }
+
+  .od-btn{
+    width:100%;
+  }
+
+}
+
+@media(max-width:480px){
+
+  .od-page{
+    padding:20px 15px;
+  }
+
+  .od-title{
+    font-size:18px;
+  }
+
+}
+
+/* Hover effect */
+.od-table tbody tr:hover{
+  background:#e8f1ff;
+  transform:scale(1.002);
+  transition:.2s ease;
+}
+
+/* ================= LINK ================= */
+
+.tc-link{
+  color:#2563eb;
+  font-weight:600;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.tc-link:hover{
+  color:#1d4ed8;
+  text-decoration:underline;
+}
+
+/* ALIGN FIRST 3 COLUMNS LEFT */
+
+.od-table th:nth-child(1),
+.od-table td:nth-child(1),
+.od-table th:nth-child(2),
+.od-table td:nth-child(2),
+.od-table th:nth-child(4),
+.od-table td:nth-child(4){
+  text-align:left;
+}
+
+
+/* CENTER OTHER COLUMNS */
+
+.od-table th:nth-child(n+3):not(:nth-child(4)),
+.od-table td:nth-child(n+3):not(:nth-child(4)){
+  text-align:center;
+}

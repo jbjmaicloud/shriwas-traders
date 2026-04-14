@@ -1,0 +1,186 @@
+/* ================= TITLE ================= */
+.report-title{
+  text-align:center;
+  margin-bottom:30px;
+  margin-top: 100px;
+  }
+  
+  .report-title h2{
+  font-size:2.3rem;
+  font-weight:900;
+  letter-spacing:.5px;
+  background:linear-gradient(90deg,#111,#2563eb);
+  -webkit-background-clip:text;
+  color:transparent;
+  margin-bottom:6px;
+  }
+  
+  .report-title p{
+  color:#6b7280;
+  font-size:15px;
+  }
+  
+  
+  /* ================= CARD ================= */
+  .report-search-card{
+  background:rgba(255,255,255,.75);
+  backdrop-filter:blur(10px);
+  border-radius:18px;
+  padding:26px;
+  box-shadow:0 18px 45px rgba(0,0,0,.08);
+  transition:.25s;
+  }
+  
+  .report-search-card:hover{
+  transform:translateY(-3px);
+  box-shadow:0 24px 60px rgba(0,0,0,.12);
+  }
+  
+  
+  /* ================= SEARCH BOX ================= */
+  .report-search-box{
+  display:flex;
+  gap:14px;
+  align-items:center;
+  }
+  
+  
+  /* INPUT WRAP */
+  .report-input-wrap{
+  position:relative;
+  flex:1;
+  }
+  
+  
+  /* ICON */
+  .report-search-icon{
+  position:absolute;
+  left:14px;
+  top:50%;
+  transform:translateY(-50%);
+  font-size:17px;
+  opacity:.6;
+  pointer-events:none;
+  }
+  
+  
+  /* INPUT */
+  .report-search-box input{
+  width:100%;
+  padding:13px 14px 13px 42px;
+  border-radius:12px;
+  border:1px solid #d1d5db;
+  font-size:15px;
+  transition:.25s;
+  background:#fff;
+  }
+  
+  .report-search-box input:focus{
+  outline:none;
+  border-color:#2563eb;
+  box-shadow:0 0 0 3px rgba(37,99,235,.15);
+  }
+  
+  
+  /* BUTTON */
+  .report-search-box button{
+  padding:13px 28px;
+  border:none;
+  border-radius:12px;
+  background:linear-gradient(135deg,#2563eb,#1d4ed8);
+  color:#fff;
+  font-weight:700;
+  letter-spacing:.3px;
+  cursor:pointer;
+  transition:.25s;
+  white-space:nowrap;
+  }
+  
+  .report-search-box button:hover{
+  transform:translateY(-2px);
+  box-shadow:0 10px 25px rgba(37,99,235,.35);
+  }
+  
+  .report-search-box button:active{
+  transform:scale(.97);
+  }
+  
+  
+  /* ERROR */
+  .report-error{
+  margin-top:10px;
+  color:#dc2626;
+  font-weight:600;
+  font-size:14px;
+  }
+  
+  
+  /* ================= LOADING ================= */
+  .report-msg{
+  text-align:center;
+  margin-top:20px;
+  color:#64748b;
+  font-weight:500;
+  }
+  
+  
+  /* ================= MOBILE ================= */
+  @media(max-width:600px){
+  
+  .report-search-box{
+  flex-direction:column;
+  }
+  
+  .report-search-box button{
+  width:100%;
+  }
+  
+  .report-title h2{
+  font-size:1.7rem;
+  }
+  
+  .report-search-card{
+  padding:20px;
+  }
+  
+  }
+  .report-dropdown{
+    position:absolute;
+    top:105%;
+    left:0;
+    width:100%;
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+    max-height:260px;
+    overflow-y:auto;
+    z-index:10;
+    }
+    
+    .report-item{
+    padding:12px 16px;
+    cursor:pointer;
+    display:flex;
+    flex-direction:column;
+    gap:2px;
+    transition:.2s;
+    }
+    
+    .report-item:hover{
+    background:#f1f5ff;
+    }
+    
+    .report-item strong{
+    font-size:15px;
+    }
+    
+    .report-item span{
+    font-size:13px;
+    color:#64748b;
+    }
+    
+    .report-item small{
+    font-size:12px;
+    color:#94a3b8;
+    }
+    

@@ -1,0 +1,183 @@
+/* ================= OVERLAY ================= */
+.admin-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  animation: fadeIn 0.25s ease;
+}
+
+/* ================= MODAL ================= */
+.admin-modal {
+  position: relative;
+  background: #ffffff;
+  width: 100%;
+  max-width: 420px;
+  padding: 38px 32px 32px;
+  border-radius: 20px;
+  box-shadow: 0 35px 80px rgba(0, 0, 0, 0.35);
+  animation: slideUp 0.35s ease;
+}
+
+/* ================= CLOSE (❌) ================= */
+.admin-close {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1;
+  color: #555;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.admin-close:hover {
+  color: #c62828;
+  transform: scale(1.1);
+}
+
+/* ================= TITLE ================= */
+.admin-title {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.admin-subtitle {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 28px;
+}
+
+/* ================= FIELD ================= */
+.admin-field {
+  margin-bottom: 18px;
+}
+
+.admin-field label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.admin-field input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1.6px solid #ddd;
+  font-size: 0.95rem;
+  transition: all 0.25s ease;
+}
+
+.admin-field input:focus {
+  outline: none;
+  border-color: #ffc107;
+  box-shadow: 0 0 0 3px rgba(255, 193, 7, 0.25);
+}
+
+/* ================= ERROR ================= */
+.admin-error {
+  background: #fdecea;
+  color: #c62828;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  margin-bottom: 14px;
+  text-align: center;
+}
+
+/* ================= LOGIN BUTTON ================= */
+.admin-login-btn {
+  width: 100%;
+  background: #ffc107;
+  border: none;
+  padding: 13px;
+  border-radius: 32px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.admin-login-btn:hover {
+  background: #ffb300;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3);
+}
+
+/* ================= CANCEL ================= */
+.admin-cancel-btn {
+  width: 100%;
+  margin-top: 12px;
+  background: none;
+  border: none;
+  font-size: 0.9rem;
+  color: #555;
+  cursor: pointer;
+}
+
+.admin-cancel-btn:hover {
+  text-decoration: underline;
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(25px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 480px) {
+  .admin-modal {
+    margin: 0 14px;
+    padding: 32px 22px 28px;
+  }
+
+  .admin-title {
+    font-size: 1.5rem;
+  }
+
+  .admin-close {
+    top: 12px;
+    right: 14px;
+  }
+}
+.admin-error{
+  margin-top:10px;
+  padding:10px;
+  background:#ffe5e5;
+  color:#b00020;
+  border-radius:6px;
+  font-size:14px;
+  text-align:center;
+}
+.admin-debug{
+  margin-top:10px;
+  padding:12px;
+  background:#111;
+  color:#ff6b6b;
+  border-radius:6px;
+  font-size:13px;
+  max-height:200px;
+  overflow:auto;
+}

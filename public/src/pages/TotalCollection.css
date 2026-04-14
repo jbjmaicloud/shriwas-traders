@@ -1,0 +1,294 @@
+/* ================= PAGE ================= */
+.tc-page{
+    max-width:1300px;
+    margin:auto;
+    padding:30px 20px;
+    margin-top:60px;
+    font-family:Inter,system-ui,sans-serif;
+  }
+  
+  
+  /* ================= HEADER ================= */
+  .tc-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-bottom:25px;
+    flex-wrap:wrap;
+    gap:10px;
+  }
+  
+  .tc-title{
+    flex:1;
+    text-align:center;
+    font-size:28px;
+    font-weight:700;
+    color:#1e293b;
+  }
+  
+  
+  /* ================= BUTTON ================= */
+  .tc-btn{
+    border:none;
+    padding:12px 20px;
+    border-radius:12px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.25s;
+  }
+  
+  .tc-back{
+    background:#111;
+    color:#fff;
+  }
+  .tc-back:hover{
+    background:#333;
+  }
+  
+  .tc-export{
+    background:#16a34a;
+    color:white;
+  }
+  .tc-export:hover{
+    background:#15803d;
+  }
+  
+  
+  /* ================= TABLE ================= */
+  .tc-table{
+    width:100%;
+    border-collapse:collapse;
+    background:#fff;
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+  }
+  
+  
+  /* HEADER */
+  .tc-table thead{
+    background:#0f172a;
+    color:#fff;
+  }
+  
+  .tc-table th{
+    padding:16px;
+    font-size:14px;
+    letter-spacing:.5px;
+    text-align:center;
+  }
+  
+  
+  /* BODY */
+  .tc-table td{
+    padding:14px 16px;
+    border-bottom:1px solid #f1f5f9;
+    font-size:14px;
+    color:#334155;
+    text-align:center;
+    font-variant-numeric:tabular-nums;
+  }
+  
+  
+  /* Customer column left align */
+  .tc-table th:nth-child(2),
+  .tc-table td:nth-child(2){
+    text-align:left;
+    padding-left:18px;
+  }
+  
+  
+  /* zebra rows */
+  .tc-table tbody tr:nth-child(even){
+    background:#fafcff;
+  }
+  
+  /* hover */
+  .tc-table tbody tr:hover{
+    background:#eef4ff;
+  }
+  
+  
+  /* ================= TOTAL ROW ================= */
+  .tc-total{
+    background:#eef2ff !important;
+    font-weight:700;
+  }
+  
+  .tc-total td{
+    border-top:3px solid #6366f1;
+    font-size:15px;
+    color:#1e3a8a;
+  }
+  
+  
+  /* ================= LOADING ================= */
+  .tc-loading{
+    text-align:center;
+    padding:50px;
+    font-weight:600;
+    color:#64748b;
+  }
+  
+  
+  /* ================= MOBILE ================= */
+  @media(max-width:768px){
+  
+    .tc-header{
+      flex-direction:column;
+      align-items:stretch;
+    }
+  
+    .tc-title{
+      order:-1;
+    }
+  
+    .tc-table th,
+    .tc-table td{
+      padding:12px;
+      font-size:13px;
+    }
+  }
+  
+  @media(max-width:500px){
+  
+    .tc-page{
+      padding:15px;
+    }
+  
+    .tc-title{
+      font-size:22px;
+    }
+  
+    .tc-btn{
+      width:100%;
+    }
+  }
+
+  .tc-link{
+    cursor:pointer;
+    color:#2563eb;
+    font-weight:600;
+    text-decoration: none;
+  }
+  
+  .tc-link:hover{
+    text-decoration:none;
+    color:#1e40af;
+  }
+
+  /* ================= FILTER SECTION ================= */
+
+.tc-filters{
+  display:flex;
+  gap:15px;
+  align-items:center;
+  margin-bottom:25px;
+  flex-wrap:wrap;
+  background:#f8fafc;
+  padding:16px;
+  border-radius:14px;
+  box-shadow:0 4px 15px rgba(0,0,0,.05);
+}
+
+
+/* ================= SEARCH INPUT ================= */
+
+.tc-filters input[type="text"]{
+  flex:1;
+  min-width:220px;
+  padding:12px 14px;
+  border-radius:10px;
+  border:1px solid #e2e8f0;
+  font-size:14px;
+  outline:none;
+  transition:.2s;
+  background:white;
+}
+
+.tc-filters input[type="text"]:focus{
+  border-color:#6366f1;
+  box-shadow:0 0 0 2px rgba(99,102,241,.15);
+}
+
+
+/* ================= DATE INPUT ================= */
+
+.tc-filters input[type="date"]{
+  padding:11px 12px;
+  border-radius:10px;
+  border:1px solid #e2e8f0;
+  font-size:14px;
+  outline:none;
+  background:white;
+  transition:.2s;
+}
+
+.tc-filters input[type="date"]:focus{
+  border-color:#6366f1;
+  box-shadow:0 0 0 2px rgba(99,102,241,.15);
+}
+
+
+/* ================= SEARCH BUTTON ================= */
+
+.tc-filters button{
+  padding:11px 20px;
+  border:none;
+  background:#6366f1;
+  color:white;
+  font-weight:600;
+  border-radius:10px;
+  cursor:pointer;
+  transition:.25s;
+}
+
+.tc-filters button:hover{
+  background:#4f46e5;
+}
+
+
+
+/* ================= MOBILE ================= */
+
+@media(max-width:768px){
+
+  .tc-filters{
+    flex-direction:column;
+    align-items:stretch;
+    gap:12px;
+  }
+
+  .tc-filters input[type="text"]{
+    width:100%;
+  }
+
+  .tc-filters input[type="date"]{
+    width:100%;
+  }
+
+  .tc-filters button{
+    width:100%;
+  }
+
+}
+
+/* ================= LEFT ALIGN FIRST 3 COLUMNS ================= */
+
+.tc-table th:nth-child(1),
+.tc-table td:nth-child(1),
+.tc-table th:nth-child(2),
+.tc-table td:nth-child(2),
+.tc-table th:nth-child(3),
+.tc-table td:nth-child(3){
+  text-align:left;
+  padding-left:18px;
+}
+
+
+/* ================= CENTER REMAINING COLUMNS ================= */
+
+.tc-table th:nth-child(n+4),
+.tc-table td:nth-child(n+4){
+  text-align:center;
+}

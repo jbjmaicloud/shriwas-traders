@@ -1,0 +1,202 @@
+/* PAGE */
+
+.tnc-page{
+  max-width:1300px;
+  margin:auto;
+  padding:30px 20px;
+  margin-top:60px;
+  font-family:Inter,system-ui;
+  }
+  
+  
+  /* HEADER */
+  
+  .tnc-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:25px;
+  flex-wrap:wrap;
+  gap:10px;
+  }
+  
+  .tnc-title{
+  flex:1;
+  text-align:center;
+  font-size:28px;
+  font-weight:700;
+  color:#1e293b;
+  }
+  
+  
+  /* BUTTON */
+  
+  .tnc-btn{
+  border:none;
+  padding:12px 18px;
+  border-radius:12px;
+  font-weight:600;
+  cursor:pointer;
+  }
+  
+  .tnc-back{
+  background:#111;
+  color:white;
+  }
+  
+  .tnc-export{
+  background:#16a34a;
+  color:white;
+  }
+  
+  
+  /* TABLE */
+  
+  .tnc-table-wrap{
+  overflow-x:auto;
+  }
+  
+  .tnc-table{
+  width:100%;
+  border-collapse:collapse;
+  background:#fff;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+  }
+  
+  .tnc-table thead{
+  background:#0f172a;
+  color:white;
+  }
+  
+  .tnc-table th{
+  padding:16px;
+  font-size:14px;
+  }
+  
+  .tnc-table td{
+  padding:14px 16px;
+  border-bottom:1px solid #f1f5f9;
+  font-size:14px;
+  vertical-align:top;
+  }
+  
+  .tnc-table tbody tr:nth-child(even){
+  background:#fafcff;
+  }
+  
+  .tnc-table tbody tr:hover{
+  background:#eef4ff;
+  }
+  
+  
+  /* ALIGNMENT */
+  
+  .tnc-left{
+  text-align:left;
+  }
+  
+  .tnc-center{
+  text-align:center;
+  }
+  
+  
+  /* ADDRESS WRAP */
+  
+  .tnc-address{
+  max-width:260px;
+  white-space:normal;
+  word-break:break-word;
+  line-height:1.4;
+  text-align:left;
+  }
+  
+  
+  /* EMPTY */
+  
+  .tnc-empty{
+  text-align:center;
+  padding:30px;
+  color:#64748b;
+  }
+  
+  
+  /* LOADING */
+  
+  .tnc-loading{
+  text-align:center;
+  padding:60px;
+  font-weight:600;
+  color:#64748b;
+  }
+  
+  
+  /* MOBILE */
+  
+  @media(max-width:768px){
+  
+  .tnc-header{
+  flex-direction:column;
+  align-items:stretch;
+  }
+  
+  .tnc-title{
+  order:-1;
+  }
+  
+  .tnc-btn{
+  width:100%;
+  }
+  
+  .tnc-table th,
+  .tnc-table td{
+  padding:12px;
+  font-size:13px;
+  }
+  
+  }
+
+  /* ================= COLUMN ALIGNMENT ================= */
+
+/* Customer Name (Left) */
+.tnc-table th:nth-child(1),
+.tnc-table td:nth-child(1){
+  text-align:left;
+}
+
+/* Mobile (Center) */
+.tnc-table th:nth-child(2),
+.tnc-table td:nth-child(2){
+  text-align:center;
+}
+
+/* Address / Place Of Supply (Left) */
+.tnc-table th:nth-child(3),
+.tnc-table td:nth-child(3){
+  text-align:left;
+}
+
+/* Invoice No (Center) */
+.tnc-table th:nth-child(4),
+.tnc-table td:nth-child(4){
+  text-align:center;
+}
+
+/* Net Amount (Center) */
+.tnc-table th:nth-child(5),
+.tnc-table td:nth-child(5){
+  text-align:center;
+}
+
+/* Invoice Date (Center) */
+.tnc-table th:nth-child(6),
+.tnc-table td:nth-child(6){
+  text-align:center;
+}
+
+.tnc-address{
+  max-width:260px;
+  white-space:normal;
+  word-break:break-word;
+}

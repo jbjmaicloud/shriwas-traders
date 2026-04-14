@@ -1,0 +1,262 @@
+/* ================= HEADER ================= */
+.st-navbar {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  background: linear-gradient(90deg, #fff3b0, #ffd54f);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* ================= CONTAINER ================= */
+.st-nav-container {
+  max-width: 1300px;
+  margin: auto;
+  padding: 10px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ================= BRAND ================= */
+.st-brand {
+  font-size: 1.3rem;
+  font-weight: 900;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.st-brand span {
+  color: #ff9800;
+}
+
+/* ================= MENU ================= */
+.st-menu {
+  display: flex;
+  gap: 22px;
+  list-style: none;
+  align-items: center;
+}
+
+.st-menu li {
+  position: relative;
+}
+
+.st-menu a,
+.st-submenu-title {
+  text-decoration: none;
+  font-weight: 600;
+  color: #222;
+  cursor: pointer;
+  padding: 6px 0;
+}
+
+/* ================= SUBMENU ================= */
+.st-submenu-list {
+  position: absolute;
+  top: 120%;
+  left: 0;
+  background: #fff;
+  border-radius: 10px;
+  width: 230px;
+  padding: 8px 0;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  display: none;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.st-submenu:hover .st-submenu-list {
+  display: block;
+}
+
+.st-submenu-list li {
+  list-style: none;
+}
+
+.st-submenu-list a {
+  display: block;
+  padding: 8px 14px;
+  font-size: 14px;
+}
+
+.st-submenu-list a:hover {
+  background: #f5f5f5;
+}
+
+/* ================= ACTIONS ================= */
+.st-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.st-cart-btn {
+  position: relative;
+  background: #111;
+  color: #fff;
+  border-radius: 50%;
+  padding: 6px 12px;
+  border: none;
+  cursor: pointer;
+}
+
+.st-cart-badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: red;
+  color: #fff;
+  font-size: 0.7rem;
+  padding: 2px 5px;
+  border-radius: 50%;
+}
+
+.st-admin-btn {
+  background: #111;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.st-admin-btn.dashboard {
+  background: #1976d2;
+}
+
+.st-admin-btn.logout {
+  background: #c62828;
+}
+
+/* ================= HAMBURGER ================= */
+.st-hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.st-hamburger span {
+  width: 22px;
+  height: 3px;
+  background: #111;
+}
+
+/* ================= MOBILE ================= */
+/* ================= MOBILE NAV ================= */
+@media (max-width: 992px){
+
+  /* container spacing */
+  .st-nav-container{
+    padding:12px 16px;
+  }
+
+  /* MENU PANEL */
+  .st-menu{
+    position: fixed;
+    top:64px;
+    left:0;
+    width:100%;
+    height: calc(100vh - 64px);
+    background:#fff;
+    flex-direction:column;
+    align-items:flex-start;
+    padding:25px;
+    gap:18px;
+    transform:translateX(-100%);
+    transition:.35s ease;
+    display:flex;
+    overflow-y:auto;
+  }
+
+  .st-menu.active{
+    transform:translateX(0);
+  }
+
+  /* links */
+  .st-menu a,
+  .st-submenu-title{
+    font-size:17px;
+    width:100%;
+    padding:10px 0;
+    border-bottom:1px solid #eee;
+  }
+
+  /* submenu mobile */
+  .st-submenu-list{
+    position:static;
+    width:100%;
+    box-shadow:none;
+    background:#fafafa;
+    border-radius:8px;
+    margin-top:6px;
+    display:block;
+  }
+
+  .st-submenu-list a{
+    padding:10px 14px;
+    font-size:15px;
+  }
+
+  /* show hamburger */
+  .st-hamburger{
+    display:flex;
+  }
+
+}
+/* ================= SMALL MOBILE ================= */
+@media (max-width:480px){
+
+  .st-brand{
+    font-size:1rem;
+  }
+
+  .st-nav-container{
+    padding:10px 12px;
+  }
+
+  .st-admin-btn{
+    padding:6px 12px;
+    font-size:12px;
+  }
+
+  .st-cart-btn{
+    padding:6px 10px;
+  }
+
+  .st-menu{
+    padding:20px 18px;
+  }
+
+}
+
+@media (max-width:360px){
+
+  .st-brand{
+    font-size:.9rem;
+  }
+
+  .st-admin-btn{
+    padding:5px 10px;
+    font-size:11px;
+  }
+
+}
+
+.st-hamburger span{
+  transition:.3s;
+}
+
+.st-hamburger.open span:nth-child(1){
+  transform:rotate(45deg) translateY(7px);
+}
+
+.st-hamburger.open span:nth-child(2){
+  opacity:0;
+}
+
+.st-hamburger.open span:nth-child(3){
+  transform:rotate(-45deg) translateY(-7px);
+}

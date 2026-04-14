@@ -1,0 +1,172 @@
+/* ================= PAGE ================= */
+
+.pv-page{
+    max-width:720px;
+    margin:auto;
+    padding:70px 20px;
+    font-family:"Inter","Segoe UI",sans-serif;
+    }
+    
+    /* ================= TITLE ================= */
+    
+    .pv-title{
+    text-align:center;
+    font-size:28px;
+    font-weight:700;
+    margin-bottom:30px;
+    color:#2a4b8d;
+    }
+    
+    /* ================= CARD ================= */
+    
+    .pv-card{
+    background:#fff;
+    border-radius:16px;
+    padding:30px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.08);
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+    border:1px solid #eef1f5;
+    }
+    
+    /* ================= ROW ================= */
+    
+    .pv-row{
+    display:grid;
+    grid-template-columns:180px 1fr;
+    align-items:center;
+    padding:14px 0;
+    border-bottom:1px dashed #e4e7ec;
+    font-size:16px;
+    gap:10px;
+    }
+    
+    .pv-row span{
+    color:#6b7280;
+    font-weight:500;
+    }
+    
+    .pv-row strong{
+    color:#111827;
+    font-weight:600;
+    }
+    
+    /* ================= PARTY ================= */
+    
+    .pv-party{
+    color:#1d4ed8;
+    }
+    
+    /* ================= AMOUNT ================= */
+    
+    .pv-amount{
+    color:#059669;
+    font-size:18px;
+    font-weight:700;
+    }
+    
+    /* ================= BUTTON AREA ================= */
+    
+    .pv-buttons{
+    margin-top:30px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:16px;
+    }
+    
+    /* ================= BUTTON ================= */
+    
+    .pv-buttons button{
+    width:100%;
+    height:52px;
+    border:none;
+    border-radius:10px;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .25s ease;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    }
+    
+    /* ================= DOWNLOAD ================= */
+    
+    .pv-download{
+    background:linear-gradient(135deg,#3b82f6,#2563eb);
+    color:white;
+    }
+    
+    .pv-download:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 18px rgba(37,99,235,.35);
+    }
+    
+    /* ================= PRINT ================= */
+    
+    .pv-print{
+    background:linear-gradient(135deg,#22c55e,#16a34a);
+    color:white;
+    }
+    
+    .pv-print:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 18px rgba(22,163,74,.35);
+    }
+    
+    /* ================= LOADING ================= */
+    
+    .pv-loading{
+    text-align:center;
+    padding:60px;
+    font-size:18px;
+    color:#6b7280;
+    }
+    
+    /* ================= ERROR ================= */
+    
+    .pv-error{
+    text-align:center;
+    padding:60px;
+    color:#dc2626;
+    font-weight:600;
+    }
+    
+    /* ================= MOBILE ================= */
+    
+    @media(max-width:600px){
+    
+    .pv-page{
+    padding:30px 16px;
+    }
+    
+    .pv-card{
+    padding:22px;
+    }
+    
+    .pv-row{
+    grid-template-columns:1fr;
+    gap:4px;
+    font-size:14px;
+    }
+    
+    .pv-buttons{
+    grid-template-columns:1fr;
+    }
+    
+    .pv-title{
+    font-size:22px;
+    }
+    
+    }
+    
+    /* ================= SMALL MOBILE ================= */
+    
+    @media(max-width:420px){
+    
+    .pv-amount{
+    font-size:16px;
+    }
+    
+    }

@@ -1,0 +1,466 @@
+/* ================= PAGE ================= */
+
+.cr-page{
+  max-width:1300px;
+  margin:auto;
+  padding:30px 20px;
+  margin-top:60px;
+  font-family:Inter,system-ui,sans-serif;
+}
+
+
+
+/* ================= HEADER ================= */
+
+.cr-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:25px;
+  flex-wrap:wrap;
+  gap:10px;
+}
+
+.cr-title{
+  flex:1;
+  text-align:center;
+  font-size:28px;
+  font-weight:700;
+  color:#1e293b;
+}
+
+
+
+/* ================= BUTTON ================= */
+
+.cr-btn{
+  border:none;
+  padding:12px 20px;
+  border-radius:12px;
+  font-weight:600;
+  cursor:pointer;
+  background:#111;
+  color:white;
+  transition:.25s;
+}
+
+.cr-btn:hover{
+  background:#333;
+}
+
+.cr-export{
+  background:#16a34a;
+}
+
+.cr-export:hover{
+  background:#15803d;
+}
+
+
+
+/* ================= FILTERS ================= */
+
+.cr-filters{
+  display:flex;
+  gap:15px;
+  align-items:center;
+  margin-bottom:25px;
+  flex-wrap:wrap;
+  background:#f8fafc;
+  padding:16px;
+  border-radius:14px;
+  box-shadow:0 4px 15px rgba(0,0,0,.05);
+}
+
+.cr-filters input[type="text"]{
+  flex:1;
+  min-width:220px;
+  padding:12px 14px;
+  border-radius:10px;
+  border:1px solid #e2e8f0;
+  font-size:14px;
+  outline:none;
+}
+
+.cr-filters input[type="date"]{
+  padding:11px 12px;
+  border-radius:10px;
+  border:1px solid #e2e8f0;
+  font-size:14px;
+}
+
+.cr-filters button{
+  padding:11px 20px;
+  border:none;
+  background:#6366f1;
+  color:white;
+  font-weight:600;
+  border-radius:10px;
+  cursor:pointer;
+}
+
+.cr-filters button:hover{
+  background:#4f46e5;
+}
+
+
+
+/* ================= TABLE ================= */
+
+.cr-table-wrap{
+  width:100%;
+  overflow-x:auto;
+}
+
+.cr-table{
+  width:100%;
+  border-collapse:collapse;
+  background:#fff;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+  min-width:900px;
+}
+
+
+
+/* TABLE HEADER */
+
+.cr-table thead{
+  background:#0f172a;
+  color:white;
+}
+
+.cr-table th{
+  padding:16px;
+  font-size:14px;
+  letter-spacing:.5px;
+}
+
+
+
+/* TABLE BODY */
+
+.cr-table td{
+  padding:14px 16px;
+  border-bottom:1px solid #f1f5f9;
+  font-size:14px;
+  vertical-align:top;
+}
+
+
+
+/* ZEBRA ROW */
+
+.cr-table tbody tr:nth-child(even){
+  background:#fafcff;
+}
+
+
+
+/* HOVER */
+
+.cr-table tbody tr:hover{
+  background:#eef4ff;
+}
+
+
+
+/* ================= ALIGNMENTS ================= */
+
+.tc-left{
+  text-align:left;
+}
+
+.tc-center{
+  text-align:center;
+}
+
+
+
+/* ================= ADDRESS WRAP ================= */
+
+.cr-table td:nth-child(3){
+  text-align:left;
+  max-width:260px;
+  white-space:normal;
+  word-break:break-word;
+  line-height:1.4;
+}
+
+
+
+/* ================= LINK ================= */
+
+.tc-link{
+  cursor:pointer;
+  color:#2563eb;
+  font-weight:600;
+}
+
+.tc-link:hover{
+  color:#1e40af;
+  text-decoration:underline;
+}
+
+
+
+/* ================= EMPTY ================= */
+
+.cr-empty{
+  text-align:center;
+  padding:30px;
+  color:#64748b;
+  font-weight:600;
+}
+
+
+
+/* ================= LOADING ================= */
+
+.cr-loading{
+  text-align:center;
+  padding:60px;
+  font-weight:600;
+  color:#64748b;
+}
+
+
+
+/* ================= MOBILE ================= */
+
+@media(max-width:768px){
+
+.cr-header{
+  flex-direction:column;
+  align-items:stretch;
+}
+
+.cr-title{
+  order:-1;
+}
+
+.cr-btn{
+  width:100%;
+}
+
+.cr-filters{
+  flex-direction:column;
+  align-items:stretch;
+}
+
+.cr-filters input,
+.cr-filters button{
+  width:100%;
+}
+
+.cr-table th,
+.cr-table td{
+  padding:12px;
+  font-size:13px;
+}
+
+}
+
+/* ================= TABLE ================= */
+
+.cr-table td,
+.cr-table th {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.cr-edit {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.cr-edit:hover {
+  background: #1d4ed8;
+}
+
+/* ================= MODAL ================= */
+
+.cr-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 9999; /* 🔥 IMPORTANT */
+}
+
+/* prevent background click issues */
+.cr-page {
+  position: relative;
+  z-index: 1;
+}
+
+.cr-modal-box {
+  background: #fff;
+  padding: 25px;
+  width: 350px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.cr-modal-box h3 {
+  margin-bottom: 15px;
+}
+
+.cr-modal-box input,
+.cr-modal-box textarea {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.cr-actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.cr-actions button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cr-actions button:first-child {
+  background: #16a34a;
+  color: #fff;
+}
+
+.cr-actions button:last-child {
+  background: #dc2626;
+  color: #fff;
+}
+
+/* ================= LINK ================= */
+
+.tc-link {
+  cursor: pointer;
+  color: #2563eb;
+}
+
+.tc-link:hover {
+  text-decoration: underline;
+}
+.cr-modal-box label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 4px;
+  margin-top: 8px;
+  font-weight: 500;
+  color: #444;
+}
+
+.cr-modal-box input,
+.cr-modal-box textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.cr-modal-box textarea {
+  resize: none;
+  height: 70px;
+}
+
+/* ===== MODAL BACKDROP ===== */
+.cr-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+/* ===== MODAL BOX ===== */
+.cr-modal-box {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  width: 350px;
+  animation: pop 0.25s ease;
+}
+
+@keyframes pop {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* ===== INPUTS ===== */
+.cr-modal-box input,
+.cr-modal-box textarea {
+  width: 100%;
+  margin-top: 6px;
+  margin-bottom: 12px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+/* ===== BUTTONS ===== */
+.cr-actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.cr-actions button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cr-actions button:first-child {
+  background: #007bff;
+  color: white;
+}
+
+
+
+/* ===== EDIT BUTTON ===== */
+button {
+  padding: 6px 12px;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.invoice-link {
+  color: #2563eb;       /* blue */
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.invoice-link:hover {
+  text-decoration: underline;
+  color: #1d4ed8;
+}
